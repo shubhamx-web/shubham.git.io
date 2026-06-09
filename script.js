@@ -1,0 +1,1 @@
+document.getElementById('mode').onclick=()=>document.body.classList.toggle('light');
